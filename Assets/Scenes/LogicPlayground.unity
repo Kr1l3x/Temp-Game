@@ -3524,7 +3524,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0aaec8941f8bff344b078c5d001aeff4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameHUD
-  playerHealth: {fileID: 936298759}
   playerInventory: {fileID: 936298764}
   hudText: {fileID: 911717621}
 --- !u!114 &869418574
@@ -3797,13 +3796,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 11c5db0f45f88ea4eba8af2b68b0134a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  maxHealth: 3
-  loseText: {fileID: 1356243115}
-  gameplayUI: {fileID: 748110961}
   loseSound: {fileID: 8300000, guid: e0f79e963d103a34087d347ef2fd4a4a, type: 3}
-  bgMusic: {fileID: 2079574261}
-  saw: {fileID: 1883962582}
-  timer: {fileID: 0}
 --- !u!114 &936298764
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7641,9 +7634,13 @@ MonoBehaviour:
   gameplayUI: {fileID: 748110961}
   winPanel: {fileID: 1021490989}
   losePanel: {fileID: 1356243115}
+  pausePanel: {fileID: 0}
   bgMusic: {fileID: 2079574261}
   startingLives: 3
   requiredCoins: 10
+  nextLevelName: Level2
+  autoLoadNextLevelOnWin: 1
+  nextLevelDelay: 2.5
 --- !u!1 &1821616189
 GameObject:
   m_ObjectHideFlags: 0
@@ -8409,7 +8406,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CountdownTimer
   timeRemaining: 60
   timerText: {fileID: 543218474}
-  playerHealth: {fileID: 0}
   resetLevelAtZero: 1
 --- !u!224 &2061969292
 RectTransform:
@@ -8691,12 +8687,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ExitGoal
   requiredCoins: 10
-  winText: {fileID: 1021490989}
-  gameplayUI: {fileID: 748110961}
   winSound: {fileID: 8300000, guid: 34b3d9ae9c2f3864bbb512c220a419fc, type: 3}
-  bgMusic: {fileID: 2079574261}
-  saw: {fileID: 1883962582}
-  timer: {fileID: 2061969291}
 --- !u!70 &2115539476
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
